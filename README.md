@@ -30,6 +30,7 @@ Procedure
 6)	If the selected board differs, change GPIO numbers to match its pinout. Program / Logic 
 
 
+<img width="642" height="463" alt="734126184-efe2c56c-bec0-43ff-8482-bf0e56fa6fd4" src="https://github.com/user-attachments/assets/aa5dbba9-a619-4f80-922a-33ae246eeaa8" />
 
 
 
